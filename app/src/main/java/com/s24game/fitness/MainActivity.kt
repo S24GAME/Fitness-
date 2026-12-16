@@ -19,12 +19,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Dashboard
-import androidx.compose.material.icons.filled.FitnessCenter
-import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.Button
-import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
@@ -142,19 +137,19 @@ fun FitnessApp() {
                 NavigationBarItem(
                     selected = tab == Tab.DASHBOARD, colors = colors,
                     onClick = { tab = Tab.DASHBOARD; sub = SubScreen.NONE },
-                    icon = { Icon(Icons.Filled.Dashboard, contentDescription = "Dashboard") },
+                    icon = { Text("🏠", fontSize = 20.sp) },
                     label = { Text("Dashboard") }
                 )
                 NavigationBarItem(
                     selected = tab == Tab.WORKOUT, colors = colors,
                     onClick = { tab = Tab.WORKOUT; sub = SubScreen.NONE },
-                    icon = { Icon(Icons.Filled.FitnessCenter, contentDescription = "Workout") },
+                    icon = { Text("🏋", fontSize = 20.sp) },
                     label = { Text("Workout") }
                 )
                 NavigationBarItem(
                     selected = tab == Tab.PROFILE, colors = colors,
                     onClick = { tab = Tab.PROFILE; sub = SubScreen.NONE },
-                    icon = { Icon(Icons.Filled.Person, contentDescription = "Profile") },
+                    icon = { Text("👤", fontSize = 20.sp) },
                     label = { Text("Profile") }
                 )
             }
