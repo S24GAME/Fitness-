@@ -73,7 +73,7 @@ class VoiceCoach(context: Context) {
     }
 
     fun setLanguage(code: String) { languageCode = code; if (ready) applyVoice() }
-    fun setStyle(newStyle: String) { style = newStyle; if (ready) applyVoice() }
+    fun updateStyle(newStyle: String) { style = newStyle; if (ready) applyVoice() }
 
     /** Speak with natural sentence-by-sentence pacing. */
     fun speak(text: String, flush: Boolean = true) {
